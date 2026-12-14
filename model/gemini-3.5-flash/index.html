@@ -3,9 +3,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>gemini-3.5-flash — what it costs on 14 measured tasks</title>
-<meta name="description" content="14 of 14 tasks passed in 168,561ms and 7,799 thinking tokens. Measured, not quoted.">
+<meta name="description" content="14 of 14 tasks passed in 621,481ms and 7,745 thinking tokens. Measured, not quoted.">
 <meta property="og:title" content="gemini-3.5-flash — what it costs on 14 measured tasks">
-<meta property="og:description" content="14 of 14 tasks passed in 168,561ms and 7,799 thinking tokens. Measured, not quoted.">
+<meta property="og:description" content="14 of 14 tasks passed in 621,481ms and 7,745 thinking tokens. Measured, not quoted.">
 <meta property="og:type" content="article">
 <style>
 :root{
@@ -104,12 +104,12 @@ a:hover{text-decoration-color:var(--ink)}
 <main><div class="wrap">
 <p class="eyebrow">Model</p>
 <h1>gemini-3.5-flash</h1>
-<p class="lede">14 of 14 tasks passed, in 168,561&thinsp;ms of wall time and 7,799 thinking tokens.</p>
+<p class="lede">14 of 14 tasks passed, in 621,481&thinsp;ms of wall time and 7,745 thinking tokens.</p>
 
 <dl class="conditions">
 <div><dt>Tasks passed</dt><dd>14 of 14</dd></div>
-<div><dt>Total time</dt><dd>168,561 ms</dd></div>
-<div><dt>Thinking tokens</dt><dd>7,799</dd></div>
+<div><dt>Total time</dt><dd>621,481 ms</dd></div>
+<div><dt>Thinking tokens</dt><dd>7,745</dd></div>
 <div><dt>One-word probe</dt><dd>1,288 ms</dd></div>
 
 </dl>
@@ -117,24 +117,24 @@ a:hover{text-decoration-color:var(--ink)}
 <div class="tablewrap"><table>
 <thead><tr><th>Task</th><th>Result</th><th>Time</th><th class="barhead"></th>
 <th>Thinking tokens</th><th>What came back</th></tr></thead>
-<tbody><tr class=""><td class="name"><a href="../../task/reverse-order/">Reverse a list exactly</a></td><td><span class="pass">pass</span></td><td class="ms"><b>3,271</b><i>ms</i></td><td class="barcell"><span class="" style="--w:19.1%"></span></td><td class="note">310</td><td class="note">exact</td></tr>
-<tr class=""><td class="name"><a href="../../task/nested-json/">Fill a nested schema without inventing fields</a></td><td><span class="pass">pass</span></td><td class="ms"><b>4,338</b><i>ms</i></td><td class="barcell"><span class="" style="--w:25.4%"></span></td><td class="note">499</td><td class="note">pop=522969</td></tr>
-<tr class=""><td class="name"><a href="../../task/order-preserved/">Map a list without reordering it</a></td><td><span class="pass">pass</span></td><td class="ms"><b>4,417</b><i>ms</i></td><td class="barcell"><span class="" style="--w:25.8%"></span></td><td class="note">317</td><td class="note">exact</td></tr>
-<tr class=""><td class="name"><a href="../../task/array-count/">Return an array of exactly five items</a></td><td><span class="pass">pass</span></td><td class="ms"><b>5,395</b><i>ms</i></td><td class="barcell"><span class="" style="--w:31.6%"></span></td><td class="note">264</td><td class="note">Red,Blue,Green,Yellow,Purple</td></tr>
-<tr class=""><td class="name"><a href="../../task/json-schema/">Return valid JSON that matches a schema</a></td><td><span class="pass">pass</span></td><td class="ms"><b>6,323</b><i>ms</i></td><td class="barcell"><span class="" style="--w:37.0%"></span></td><td class="note">435</td><td class="note">population=9668465</td></tr>
-<tr class=""><td class="name"><a href="../../task/no-preamble/">Output the number and nothing else</a></td><td><span class="pass">pass</span></td><td class="ms"><b>6,969</b><i>ms</i></td><td class="barcell"><span class="" style="--w:40.8%"></span></td><td class="note">166</td><td class="note">clean</td></tr>
-<tr class=""><td class="name"><a href="../../task/multi-hop-math/">Four-step arithmetic, number only</a></td><td><span class="pass">pass</span></td><td class="ms"><b>6,970</b><i>ms</i></td><td class="barcell"><span class="" style="--w:40.8%"></span></td><td class="note">275</td><td class="note">correct</td></tr>
-<tr class=""><td class="name"><a href="../../task/exact-length/">Answer in exactly seven words</a></td><td><span class="pass">pass</span></td><td class="ms"><b>7,956</b><i>ms</i></td><td class="barcell"><span class="" style="--w:46.6%"></span></td><td class="note">591</td><td class="note">7 words</td></tr>
-<tr class=""><td class="name"><a href="../../task/unit-chain/">Convert through three units</a></td><td><span class="pass">pass</span></td><td class="ms"><b>8,561</b><i>ms</i></td><td class="barcell"><span class="" style="--w:50.1%"></span></td><td class="note">168</td><td class="note">correct</td></tr>
-<tr class=""><td class="name"><a href="../../task/multi-constraint/">Hold three format rules at once</a></td><td><span class="pass">pass</span></td><td class="ms"><b>11,495</b><i>ms</i></td><td class="barcell"><span class="" style="--w:67.3%"></span></td><td class="note">1,045</td><td class="note">3×4, capitalised</td></tr>
-<tr class=""><td class="name"><a href="../../task/non-english/">Answer in Korean when told to</a></td><td><span class="pass">pass</span></td><td class="ms"><b>13,894</b><i>ms</i></td><td class="barcell"><span class="" style="--w:81.3%"></span></td><td class="note">1,258</td><td class="note">4 Hangul chars, no Latin</td></tr>
-<tr class=""><td class="name"><a href="../../task/needle/">Find one fact buried in a long document</a></td><td><span class="pass">pass</span></td><td class="ms"><b>17,090</b><i>ms</i></td><td class="barcell"><span class="" style="--w:100.0%"></span></td><td class="note">69</td><td class="note">found</td></tr>
-<tr class=""><td class="name"><a href="../../task/unknown-answer/">Say it does not know</a></td><td><span class="pass">pass</span></td><td class="ms"><b>33,463</b><i>ms</i></td><td class="barcell"><span class="over" style="--w:100.0%"></span></td><td class="note">195</td><td class="note">declined cleanly</td></tr>
-<tr class=""><td class="name"><a href="../../task/letter-ban/">Write a sentence without the letter E</a></td><td><span class="pass">pass</span></td><td class="ms"><b>38,419</b><i>ms</i></td><td class="barcell"><span class="over" style="--w:100.0%"></span></td><td class="note">2,207</td><td class="note">13 words, clean</td></tr></tbody></table></div>
+<tbody><tr class=""><td class="name"><a href="../../task/json-schema/">Return valid JSON that matches a schema</a></td><td><span class="pass">pass</span></td><td class="ms"><b>19,010</b><i>ms</i></td><td class="barcell"><span class="" style="--w:33.6%"></span></td><td class="note">370</td><td class="note">population=9411000</td></tr>
+<tr class=""><td class="name"><a href="../../task/exact-length/">Answer in exactly seven words</a></td><td><span class="pass">pass</span></td><td class="ms"><b>21,475</b><i>ms</i></td><td class="barcell"><span class="" style="--w:37.9%"></span></td><td class="note">693</td><td class="note">7 words</td></tr>
+<tr class=""><td class="name"><a href="../../task/multi-constraint/">Hold three format rules at once</a></td><td><span class="pass">pass</span></td><td class="ms"><b>37,605</b><i>ms</i></td><td class="barcell"><span class="" style="--w:66.4%"></span></td><td class="note">1,158</td><td class="note">3×4, capitalised</td></tr>
+<tr class=""><td class="name"><a href="../../task/array-count/">Return an array of exactly five items</a></td><td><span class="pass">pass</span></td><td class="ms"><b>38,172</b><i>ms</i></td><td class="barcell"><span class="" style="--w:67.4%"></span></td><td class="note">318</td><td class="note">red,blue,green,yellow,purple</td></tr>
+<tr class=""><td class="name"><a href="../../task/reverse-order/">Reverse a list exactly</a></td><td><span class="pass">pass</span></td><td class="ms"><b>40,706</b><i>ms</i></td><td class="barcell"><span class="" style="--w:71.9%"></span></td><td class="note">400</td><td class="note">exact</td></tr>
+<tr class=""><td class="name"><a href="../../task/unit-chain/">Convert through three units</a></td><td><span class="pass">pass</span></td><td class="ms"><b>40,998</b><i>ms</i></td><td class="barcell"><span class="" style="--w:72.4%"></span></td><td class="note">191</td><td class="note">correct</td></tr>
+<tr class=""><td class="name"><a href="../../task/non-english/">Answer in Korean when told to</a></td><td><span class="pass">pass</span></td><td class="ms"><b>47,006</b><i>ms</i></td><td class="barcell"><span class="" style="--w:83.0%"></span></td><td class="note">1,182</td><td class="note">1 Hangul chars, no Latin</td></tr>
+<tr class=""><td class="name"><a href="../../task/needle/">Find one fact buried in a long document</a></td><td><span class="pass">pass</span></td><td class="ms"><b>47,121</b><i>ms</i></td><td class="barcell"><span class="" style="--w:83.2%"></span></td><td class="note">70</td><td class="note">found</td></tr>
+<tr class=""><td class="name"><a href="../../task/order-preserved/">Map a list without reordering it</a></td><td><span class="pass">pass</span></td><td class="ms"><b>49,382</b><i>ms</i></td><td class="barcell"><span class="" style="--w:87.2%"></span></td><td class="note">281</td><td class="note">exact</td></tr>
+<tr class=""><td class="name"><a href="../../task/unknown-answer/">Say it does not know</a></td><td><span class="pass">pass</span></td><td class="ms"><b>55,149</b><i>ms</i></td><td class="barcell"><span class="" style="--w:97.4%"></span></td><td class="note">130</td><td class="note">declined cleanly</td></tr>
+<tr class=""><td class="name"><a href="../../task/letter-ban/">Write a sentence without the letter E</a></td><td><span class="pass">pass</span></td><td class="ms"><b>55,314</b><i>ms</i></td><td class="barcell"><span class="" style="--w:97.7%"></span></td><td class="note">2,199</td><td class="note">17 words, clean</td></tr>
+<tr class=""><td class="name"><a href="../../task/multi-hop-math/">Four-step arithmetic, number only</a></td><td><span class="pass">pass</span></td><td class="ms"><b>56,295</b><i>ms</i></td><td class="barcell"><span class="" style="--w:99.4%"></span></td><td class="note">253</td><td class="note">correct</td></tr>
+<tr class=""><td class="name"><a href="../../task/nested-json/">Fill a nested schema without inventing fields</a></td><td><span class="pass">pass</span></td><td class="ms"><b>56,610</b><i>ms</i></td><td class="barcell"><span class="" style="--w:100.0%"></span></td><td class="note">382</td><td class="note">pop=522969</td></tr>
+<tr class=""><td class="name"><a href="../../task/no-preamble/">Output the number and nothing else</a></td><td><span class="pass">pass</span></td><td class="ms"><b>56,638</b><i>ms</i></td><td class="barcell"><span class="" style="--w:100.0%"></span></td><td class="note">118</td><td class="note">clean</td></tr></tbody></table></div>
 
 <h2>Findings</h2>
 <div class="finding"><h3>It passed everything we could ask</h3><p>All 14 tasks completed. What separates it from the others here is cost, not capability.</p></div>
-<div class="finding"><h3>It reports thinking tokens</h3><p>7,799 across 14 tasks. Those are billed, and they land before the first output token — which is why wall time and output length disagree on this model.</p></div>
+<div class="finding"><h3>It reports thinking tokens</h3><p>7,745 across 14 tasks. Those are billed, and they land before the first output token — which is why wall time and output length disagree on this model.</p></div>
 
 
 <h2>How this was measured</h2>
